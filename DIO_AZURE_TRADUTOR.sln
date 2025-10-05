@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DIO_AZURE_TRADUTOR", "DIO_AZURE_TRADUTOR\DIO_AZURE_TRADUTOR.csproj", "{733901F3-F4CA-4188-9B69-0737879D51FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Validator_Documentos", "Validator_Documentos\Validator_Documentos.csproj", "{8BACC55D-3D18-432B-9549-E416F0FB9B0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{733901F3-F4CA-4188-9B69-0737879D51FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{733901F3-F4CA-4188-9B69-0737879D51FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{733901F3-F4CA-4188-9B69-0737879D51FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{733901F3-F4CA-4188-9B69-0737879D51FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BACC55D-3D18-432B-9549-E416F0FB9B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BACC55D-3D18-432B-9549-E416F0FB9B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BACC55D-3D18-432B-9549-E416F0FB9B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BACC55D-3D18-432B-9549-E416F0FB9B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF47E3EB-D7E8-4B74-BB46-38EA6D0FDB82}
+	EndGlobalSection
+EndGlobal
